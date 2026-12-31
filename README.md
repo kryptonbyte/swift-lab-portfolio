@@ -60,7 +60,7 @@ The visual identity combines a distinctive purple palette, the Professor Swift B
 
 <details>
 
-<summary><strong>View authentication and Explore screens in both themes</strong></summary>
+<summary><strong>Expand gallery: 4 screenshots of Authentication and Explore (Light &amp; Dark)</strong></summary>
 
 <p align="center">
   <img src="assets/screenshots/authentication-light.png" width="220" alt="Light Mode authentication screen with Sign in with Apple, Google Sign-In and Guest entry.">
